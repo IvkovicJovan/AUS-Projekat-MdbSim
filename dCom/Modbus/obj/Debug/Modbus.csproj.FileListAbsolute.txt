@@ -1,0 +1,18 @@
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\bin\Debug\Modbus.dll
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\bin\Debug\Modbus.pdb
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\bin\Debug\Common.dll
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\bin\Debug\Common.pdb
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.AssemblyReference.cache
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.CoreCompileInputs.cache
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.Up2Date
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.dll
+C:\Users\sleep\Downloads\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.pdb
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\bin\Debug\Modbus.dll
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\bin\Debug\Modbus.pdb
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\bin\Debug\Common.dll
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\bin\Debug\Common.pdb
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.AssemblyReference.cache
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.CoreCompileInputs.cache
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.csproj.Up2Date
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.dll
+C:\Users\sleep\OneDrive\Radna površina\dCom-popravljeno\dCom\Modbus\obj\Debug\Modbus.pdb
